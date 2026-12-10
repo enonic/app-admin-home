@@ -260,7 +260,7 @@ export default defineConfig(({mode}) => {
             dropTailwindAtRules(),
             autoprefixer(),
             postcssSortMediaQueries({sort: 'desktop-first'}),
-            ...(isProduction ? [cssnano({preset: ['default', {normalizeUrl: false}]})] : [])
+            ...(isProduction ? [cssnano({disable: ['normalizeUrl']})] : [])
           ]
         }
       }
