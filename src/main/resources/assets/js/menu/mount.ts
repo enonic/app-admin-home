@@ -20,10 +20,6 @@ class XpMenuElement extends HTMLElement {
         super();
         this.attachShadow({mode: 'open', delegatesFocus: true});
     }
-
-    connectedCallback(): void {
-        this.setAttribute('tabindex', '1');
-    }
 }
 
 const defineHost = (): void => {
@@ -52,7 +48,7 @@ export const mountMenu = async (options: MenuOptions): Promise<HTMLElement> => {
     defineHost();
     unmountMenu();
 
-    const host = document.createElement(HOST_TAG) as XpMenuElement;
+    const host = document.createElement(HOST_TAG);
     current = host;
     document.body.appendChild(host);
 
