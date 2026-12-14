@@ -28,7 +28,7 @@
     "@enonic/ui-kit": "^0.7.0",
     "@enonic/ui-utils": "^0.7.0",
     "nanostores": "^1.5.5",
-    "preact": "^11.2.0"
+    "preact": "^11.3.0"
   },
   "devDependencies": {
     "@enonic/eslint-config": "^3.0.0",
