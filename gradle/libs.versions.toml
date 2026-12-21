@@ -6,7 +6,7 @@ enonicDefaults = "2.1.7"
 nodeGradle = "7.1.0"
 
 # App
-libStatic = "3.0.0"
+libStatic = "3.1.0"
 libMustache = "3.0.0"
 libRouter = "4.1.0"
 
