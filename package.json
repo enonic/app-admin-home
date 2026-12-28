@@ -24,7 +24,7 @@
     "fix": "eslint --fix **/*.ts"
   },
   "dependencies": {
-    "@enonic/ui": "^1.7.1",
+    "@enonic/ui": "^1.8.0",
     "@enonic/ui-kit": "^0.8.0",
     "@enonic/ui-utils": "^0.9.0",
     "nanostores": "^1.5.5",
